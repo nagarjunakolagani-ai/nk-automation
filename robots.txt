@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nagarjunakolagani-ai.github.io/nk-automation/sitemap.xml
